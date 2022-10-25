@@ -1,0 +1,23 @@
+Welcome to the DesarrolloCloudMISO wiki!
+
+## Integrantes
+
+| Nombres  | Apellidos | Correo |
+| ------------- | ------------- | --------- |
+| Andres Eduardo  | Cardenas Jaramillo  | a.cardenasj@uniandes.edu.co |
+| Juan David  | Portilla Montealegre  | jd.portilla@uniandes.edu.co  |
+| Juan Sebastian  | Sánchez López  | js.sanchezl12@uniandes.edu.co |
+| Vladimir Alexander  | Yirsa Aperador  | v.yirsa@uniandes.edu.co |
+
+## Instrucciones de Despliegue
+
+* Descargar Docker Desktop V4.13.0
+* En el terminal correr el siguiente comando en la carpeta raiz DesarrolloCloudApiConverter: docker-compose up --build 
+* Realizar peticiones desde postman para su correcto funcionamiento 
+
+## Documentacion - Sistema de Conversion Cloud - Entorno Tradicional
+
+## Documentacion - Analisis de Capacidad
+
+## Documentacion - Postman
+
