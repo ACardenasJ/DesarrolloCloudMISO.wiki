@@ -17,6 +17,8 @@ Welcome to the DesarrolloCloudMISO wiki!
 * En el terminal correr el siguiente comando en la carpeta raiz DesarrolloCloudApiConverter: docker-compose up --build 
 * Realizar peticiones desde postman para su correcto funcionamiento 
 
+![imagen](https://user-images.githubusercontent.com/98674577/197682680-33e5c387-f679-4b5c-ba28-528741e2f7e2.png)
+
 ## [Documentacion - Sistema de Conversion Cloud - Entorno Tradicional](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/ES-us33YDK9MkqWd8ycCwHoB9GVEFCJPdjDApqPZNRWRbA?e=fBc7Bp)
 
 ## [Documentacion - Analisis de Capacidad](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/ETn7wGKEVppOiXL_0cEM46wBpAs7IGuU0b41NZQS6NnpIg?e=t65h1u)
