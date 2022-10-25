@@ -11,6 +11,8 @@ Welcome to the DesarrolloCloudMISO wiki!
 
 ## Instrucciones de Despliegue
 
+* Clonar proyecto
+* Cambiar de rama a despliegue: git checkout despliegue
 * Descargar Docker Desktop V4.13.0
 * En el terminal correr el siguiente comando en la carpeta raiz DesarrolloCloudApiConverter: docker-compose up --build 
 * Realizar peticiones desde postman para su correcto funcionamiento 
