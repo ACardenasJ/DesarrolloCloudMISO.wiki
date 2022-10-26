@@ -25,3 +25,5 @@ Welcome to the DesarrolloCloudMISO wiki!
 
 ## [Documentacion - Postman](https://uniandes-my.sharepoint.com/:u:/g/personal/js_sanchezl12_uniandes_edu_co/EUllgvE3ddZCoXlhFC212VMB7UB4pH2SyOxMzMFl--2MLg?e=Ngql62)
 
+## [Video de Entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EYAfPcBVTNFMthQa9c6TLyYB9NqbNxkPY9ztg2sy-hKlZw?e=da1G6b)
+
