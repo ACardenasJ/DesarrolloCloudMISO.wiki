@@ -31,6 +31,8 @@ Welcome to the DesarrolloCloudMISO wiki!
 
 # Entrega 2
 
+![imagen](https://user-images.githubusercontent.com/98674577/199130820-b6c04648-274b-47a9-b7a6-7e28174e4043.png)
+
 ## [Video de Creacion, instalacion, y configuracion de Maquina Virtual en GCP](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ERtELqteiMNIg8zH06p8CwABvk6O-G-ZaYbnbMc_QhEzBw?e=rLVlbT)
 
 ## [Instrucciones de instalacion y configuracion](https://uniandes-my.sharepoint.com/:w:/g/personal/js_sanchezl12_uniandes_edu_co/EVAvhAre7JZCslZOAD6a_ooBaPHxwd9y8z2wZNayWXV29w?e=BifBZT)
