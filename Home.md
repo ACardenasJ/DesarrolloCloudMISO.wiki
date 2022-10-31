@@ -9,6 +9,8 @@ Welcome to the DesarrolloCloudMISO wiki!
 | Juan Sebastian  | Sánchez López  | js.sanchezl12@uniandes.edu.co |
 | Vladimir Alexander  | Yirsa Aperador  | v.yirsa@uniandes.edu.co |
 
+# Entrega 1
+
 ## Instrucciones de Despliegue
 
 * Clonar proyecto
@@ -26,5 +28,11 @@ Welcome to the DesarrolloCloudMISO wiki!
 ## [Documentacion - Postman](https://uniandes-my.sharepoint.com/:u:/g/personal/js_sanchezl12_uniandes_edu_co/EUllgvE3ddZCoXlhFC212VMB7UB4pH2SyOxMzMFl--2MLg?e=Ngql62)
 
 ## [Video de Entrega 1](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EYAfPcBVTNFMthQa9c6TLyYB9NqbNxkPY9ztg2sy-hKlZw?e=da1G6b)
+
+# Entrega 2
+
+## [Video de Creacion, instalacion, y configuracion de Maquina Virtual en GCP](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ERtELqteiMNIg8zH06p8CwABvk6O-G-ZaYbnbMc_QhEzBw?e=rLVlbT)
+
+## [Instrucciones de instalacion y configuracion](https://uniandes-my.sharepoint.com/:w:/g/personal/js_sanchezl12_uniandes_edu_co/EVAvhAre7JZCslZOAD6a_ooBaPHxwd9y8z2wZNayWXV29w?e=BifBZT)
 
 ## [Video de Entrega 2](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EZlitdNrrXtEuAyoI369MAEBCI-cbAlwPE901U9scESMPw?e=dFekvI)
