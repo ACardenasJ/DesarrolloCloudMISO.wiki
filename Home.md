@@ -38,3 +38,5 @@ Welcome to the DesarrolloCloudMISO wiki!
 ## [Instrucciones de instalacion y configuracion](https://uniandes-my.sharepoint.com/:w:/g/personal/js_sanchezl12_uniandes_edu_co/EVAvhAre7JZCslZOAD6a_ooBaPHxwd9y8z2wZNayWXV29w?e=BifBZT)
 
 ## [Video de Entrega 2](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EZlitdNrrXtEuAyoI369MAEBCI-cbAlwPE901U9scESMPw?e=dFekvI)
+
+## [Pruebas de Carga](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/EYzA1AtzR7pAlL4_DO3tvCMBvtynG_7rlx7THUJ7y0nrmw?e=JM49SU)
