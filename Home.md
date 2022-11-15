@@ -45,6 +45,6 @@ Welcome to the DesarrolloCloudMISO wiki!
 ![imagen](https://user-images.githubusercontent.com/98674577/201780942-cd6f6471-7905-4627-9713-176387fe5226.png)
 
 ## [Documento Arquitectura](https://uniandes-my.sharepoint.com/:b:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Desarrollo%20Soft%20Nube/ENTREGA_3/Documento%20de%20arquitectura%20sprint%202.pdf?csf=1&web=1&e=cnbKmT)
-## [Documento de Pruebas]()
+## [Documento de Pruebas](https://uniandes-my.sharepoint.com/:b:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Desarrollo%20Soft%20Nube/ENTREGA_3/Pruebas%20de%20Rendimiento%203%20Iteracio%CC%81n.pdf?csf=1&web=1&e=ql8Xam)
 ## [Video de Demostracion](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Desarrollo%20Soft%20Nube/ENTREGA_3/Video%20Demostraci%C3%B3n.mp4?csf=1&web=1&e=fbU1Wv)
 ## [Desarrollo](https://github.com/ACardenasJ/DesarrolloCloudMISO/tree/release) 
