@@ -51,7 +51,7 @@ Welcome to the DesarrolloCloudMISO wiki!
 
 
 # Entrega 4
-![imagen](![image](https://user-images.githubusercontent.com/99555349/203218322-a5b1668e-f838-4972-92cf-f4fdf61f3220.png))
+![imagen](https://user-images.githubusercontent.com/99555349/203218322-a5b1668e-f838-4972-92cf-f4fdf61f3220.png)
 
 ## [Documento Arquitectura](https://uniandes-my.sharepoint.com/:b:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Desarrollo%20Soft%20Nube/ENTREGA_3/Documento%20de%20arquitectura%20sprint%202.pdf?csf=1&web=1&e=cnbKmT)
 ## [Documento de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/EbO5Wzt3VT5Ap1qiRWv6aZoBC9xqiQaUs1kZsf_Uv6sr8A?e=YOiJxF)
