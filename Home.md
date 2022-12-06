@@ -67,4 +67,5 @@ Welcome to the DesarrolloCloudMISO wiki!
 ## [Documento Arquitectura]  
 ## [Documento de Pruebas]
 ## [Video de Desmotracion, Flujo completo, infraestructura, y prueba pequeña de 5 archivos](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EXOiYtnrLYROqDfi6fmguNgBaj4UWM27k7EHEF6TfVbhgA?e=N2IrFE)
+## [Video Corriendo Pruebas](https://uniandes-my.sharepoint.com/:f:/g/personal/js_sanchezl12_uniandes_edu_co/Etqs4KlaQnxBnKSKAYlyk_gBj2aHA8RaI2611Dxhk5nNDQ?e=SwWd0c)
 ## [Desarrollo](https://github.com/ACardenasJ/DesarrolloCloudMISO/tree/release)
